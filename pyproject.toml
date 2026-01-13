@@ -1,0 +1,19 @@
+[project]
+name = "learn-ml"
+version = "0.1.0"
+description = "Learn how neural networks and LLMs work by building them from scratch"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+    "matplotlib>=3.7.0",
+    "tqdm>=4.65.0",
+    "ollama>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython",
+    "jupyter",
+]

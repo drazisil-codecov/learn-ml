@@ -1,0 +1,19 @@
+# Core dependencies for learning ML
+
+# NumPy: The foundation - provides arrays and math operations
+# We use this to build a neural network from scratch
+numpy>=1.24.0
+
+# PyTorch: The deep learning framework
+# Makes building neural networks much easier with autograd
+torch>=2.0.0
+
+# Matplotlib: For visualizing training progress
+matplotlib>=3.7.0
+
+# tqdm: Progress bars for training loops
+tqdm>=4.65.0
+
+# ollama: Python client for Ollama (local LLM runner)
+# Used in 07_build_an_agent.py
+ollama>=0.1.0
